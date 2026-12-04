@@ -6,7 +6,7 @@ nationality:
 gender: Female
 race:
   - Hispanic / Latino
-born:
+born: 1995
 died:
 website: https://www.camilagosto.com/
 photo: "/media/composers/camila-agosto.jpg"

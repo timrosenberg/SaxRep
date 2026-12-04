@@ -6,7 +6,7 @@ nationality:
 gender: "Male"
 race:
   - "White"
-born: 
+born: 1958
 died: 
 wikidata: Q138055441
 photo: 

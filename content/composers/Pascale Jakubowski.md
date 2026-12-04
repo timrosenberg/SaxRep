@@ -6,7 +6,7 @@ nationality:
 gender: Female
 race:
   - White
-born:
+born: 1960
 died:
 wikidata:
 photo: "/media/composers/pascale-jakubowski.jpg"

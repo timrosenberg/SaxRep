@@ -6,7 +6,7 @@ nationality:
 gender: Male
 race:
   - White
-born:
+born: 1950
 died:
 wikidata:
 photo: "/media/composers/david-jex.jpg"

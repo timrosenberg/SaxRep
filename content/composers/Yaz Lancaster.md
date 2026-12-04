@@ -3,7 +3,7 @@ title: "Yaz Lancaster"
 slug: yaz-lancaster
 nationality:
   - "🇺🇸 American"
-gender:
+gender: Non-binary
 race: ["African / Black"]
 born:
 died:

@@ -6,7 +6,7 @@ nationality:
 gender: Female
 race:
   - White
-born:
+born: 1949
 died:
 wikidata: Q98663410
 photo: "/media/composers/katherine-ann-murdock.jpg"

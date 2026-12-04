@@ -5,7 +5,7 @@ nationality:
   - "🇹🇼 Taiwanese"
 gender: "Female"
 race: ["East-Asian"]
-born:
+born: 1975
 died:
 wikidata:
 photo: "/media/composers/chia-yu-hsu.jpg"
