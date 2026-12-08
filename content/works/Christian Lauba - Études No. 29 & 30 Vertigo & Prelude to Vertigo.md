@@ -8,7 +8,7 @@ instruments:
   - Unaccompanied
 composed: 2015
 year-of-study: Advanced
-streaming:
+streaming: https://www.youtube.com/watch?v=U8S_NgbmO6I
 purchase:
   - "Two-study collection (tenor) · https://resolute-music.com/products/vertigo-prelude-to-vertigo"
 added: 2024-02-23

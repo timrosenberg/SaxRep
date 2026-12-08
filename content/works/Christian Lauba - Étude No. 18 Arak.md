@@ -8,7 +8,7 @@ instruments:
   - "Unaccompanied"
 composed: 
 year-of-study: "Advanced"
-streaming: 
+streaming: https://www.youtube.com/watch?v=MnVFbnzfRL8
 purchase:
   - "Volume 7 collection (soprano) · https://resolute-music.com/products/volume-7-etudes"
 added: 2024-02-23

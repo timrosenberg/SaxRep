@@ -8,7 +8,7 @@ instruments:
   - "Duo"
 composed: 
 year-of-study: "Advanced"
-streaming: 
+streaming: https://www.youtube.com/watch?v=goO2I67wwlI
 purchase:
   - "Neuf Études, Book 3 collection · https://www.prestomusic.com/sheet-music/products/7380893--christian-lauba-neuf-etudes-9-pour-saxophones-cahier-3"
 added: 2024-02-23

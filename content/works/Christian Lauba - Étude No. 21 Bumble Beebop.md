@@ -8,7 +8,7 @@ instruments:
   - "Unaccompanied"
 composed: 
 year-of-study: "Advanced"
-streaming: 
+streaming: https://www.youtube.com/watch?v=Mi4rK7QZtJc
 purchase:
   - "https://resolute-music.com/products/bumble-beebop-etude-21"
 added: 2024-02-23

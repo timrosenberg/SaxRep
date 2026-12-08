@@ -8,7 +8,7 @@ instruments:
   - "Unaccompanied"
 composed: 
 year-of-study: "Advanced"
-streaming: 
+streaming: https://www.youtube.com/watch?v=vd3bvgpYxp8
 purchase:
   - "https://resolute-music.com/products/banjo"
 added: 2024-02-23

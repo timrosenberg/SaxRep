@@ -8,7 +8,7 @@ instruments:
   - "Unaccompanied"
 composed: 
 year-of-study: "Advanced"
-streaming: 
+streaming: https://www.youtube.com/watch?v=HkG7qgBibzE
 purchase:
   - "https://resolute-music.com/products/samba-etude-31"
 added: 2024-02-23

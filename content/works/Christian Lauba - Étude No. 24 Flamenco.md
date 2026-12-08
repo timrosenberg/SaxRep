@@ -8,7 +8,7 @@ instruments:
   - "Unaccompanied"
 composed: 
 year-of-study: "Advanced"
-streaming: 
+streaming: https://www.youtube.com/watch?v=zOxoRstJu78
 purchase:
   - "https://resolute-music.com/products/flamenco-etude-24"
 added: 2024-02-23

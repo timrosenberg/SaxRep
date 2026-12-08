@@ -8,7 +8,7 @@ instruments:
   - "Unaccompanied"
 composed: 
 year-of-study: "Advanced"
-streaming: 
+streaming: https://www.youtube.com/watch?v=HdiN6v42LwA
 purchase:
   - "https://resolute-music.com/products/partyta-etude-19"
 added: 2024-02-23

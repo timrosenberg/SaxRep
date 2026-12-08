@@ -8,7 +8,7 @@ instruments:
   - "Piano"
 composed: 
 year-of-study: "Advanced"
-streaming: 
+streaming: https://www.youtube.com/watch?v=qh-TBDEF29I
 purchase:
   - "https://resolute-music.com/products/just-a-song-etude-32"
 added: 2024-02-23

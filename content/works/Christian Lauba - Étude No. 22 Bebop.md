@@ -8,7 +8,7 @@ instruments:
   - "Unaccompanied"
 composed: 
 year-of-study: "Advanced"
-streaming: 
+streaming: https://www.youtube.com/watch?v=yFTmf8zv7e4
 purchase:
   - "https://resolute-music.com/products/bebop-etude-22"
 added: 2024-02-23

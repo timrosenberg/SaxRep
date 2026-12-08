@@ -8,7 +8,7 @@ instruments:
   - "Unaccompanied"
 composed: 
 year-of-study: "Advanced"
-streaming: 
+streaming: https://www.youtube.com/watch?v=9aeeHn8EclU
 purchase:
   - "https://resolute-music.com/products/merengue-etude-33"
 added: 2024-02-23
