@@ -4,17 +4,15 @@ SaxRep uses the existing Hugo site and GitHub Pages deployment. The configured c
 
 ## Current state
 
-Checked on November 12, 2026, after Tim reported that Claude completed the domain setup:
+Checked on December 16, 2026:
 
-- GitHub Pages reports the custom domain `saxrep.com` and the URL `https://saxrep.com/`.
-- `saxrep.com` resolves to all four GitHub Pages A records listed below.
-- `www.saxrep.com` has the CNAME target `timrosenberg.github.io`.
-- `https://saxrep.com/` returns HTTP 200 from GitHub with a valid certificate.
-- GitHub reports an approved certificate for `saxrep.com` and `www.saxrep.com`. HTTPS enforcement is enabled.
-- The live HTML still references `/SaxoBrain/css/site.css`, while the stylesheet is served at `/css/site.css`. A new-domain rebuild is needed to restore styling and the matching script paths.
+- GitHub Pages reports the custom domain `saxrep.com`, the URL `https://saxrep.com/`, and enforced HTTPS.
+- `https://saxrep.com/` returns HTTP 200. The live HTML loads `/css/site.css` and its scripts from root paths, and its canonical link is `https://saxrep.com/`.
+- The live address manifest at `https://saxrep.com/addresses.txt` uses root paths with no `/SaxoBrain/` prefix.
+- The repository was renamed to `timrosenberg/SaxRep` the same day. The Pages custom domain and HTTPS settings carried over.
 - The older source configuration used `saxobrain.timothyrosenberg.com`. The Pages API does not report that hostname as its custom domain. Its historical use by visitors is unknown.
 
-The Pages, DNS, and HTTPS setup is verified. A successful publish using the new domain remains outstanding. Source review and publication are tracked in [issue #6](https://github.com/timrosenberg/SaxRep/issues/6).
+The rebrand in [issue #6](https://github.com/timrosenberg/SaxRep/issues/6) is published.
 
 ## Review and publish the rebrand
 
