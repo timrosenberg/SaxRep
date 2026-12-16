@@ -4,7 +4,7 @@
 
 **Goal:** Display an album player for each of the eight volumes on one page.
 
-**Spec:** https://github.com/timrosenberg/SaxoBrain/issues/8
+**Spec:** https://github.com/timrosenberg/SaxRep/issues/8
 
 **Architecture:** Extend the existing opt-in body YouTube link renderer to accept playlist URLs. Keep the first album's existing template player and track controls; author Volumes 2–6 as ordinary playlist links under volume headings. Optional Markdown link titles provide distinct accessible player titles. An explicit recording callout reuses the existing recording-player partial for Spotify albums for Volumes 7–8, as Tim approved after their YouTube embeds returned auth errors.
 

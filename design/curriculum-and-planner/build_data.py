@@ -5,7 +5,7 @@ import re, glob, os, sys, json
 
 ROOT = sys.argv[1]
 OUT = sys.argv[2]
-SITE = "https://timrosenberg.github.io/SaxoBrain"
+SITE = "https://saxrep.com"
 
 
 def split_fm(path):

@@ -4,7 +4,7 @@
 
 Goal: direct content updates to main remain easy; production accepts only validated content and reviewed structural changes.
 
-Spec: https://github.com/timrosenberg/SaxoBrain/issues/2, approved by Tim in chat on November 11, 2026.
+Spec: https://github.com/timrosenberg/SaxRep/issues/2, approved by Tim in chat on November 11, 2026.
 
 Architecture: main and PRs run validation with read-only permissions. The normal publishing gate checks every commit since the previous healthy release and validates the exact current main revision. A separate deployment job publishes that tested artifact and runs smoke checks. Tim chose to keep the existing hosting and process guardrails after review demonstrated that an environment-protected branch would not provide hard isolation against deliberate workflow rewrites.
 

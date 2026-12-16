@@ -55,7 +55,7 @@ def inspect(repo):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--repo', default='timrosenberg/SaxoBrain')
+    parser.add_argument('--repo', default='timrosenberg/SaxRep')
     parser.add_argument('--apply', action='store_true')
     parser.add_argument('--implementation-pr', type=int, help='Reviewed and merged implementation PR required for activation')
     args = parser.parse_args()

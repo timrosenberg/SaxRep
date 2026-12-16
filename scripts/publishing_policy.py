@@ -225,7 +225,7 @@ def main():
     parser.add_argument('--head', required=True)
     parser.add_argument('--base')
     parser.add_argument('--pr', type=int)
-    parser.add_argument('--repository', default='timrosenberg/SaxoBrain')
+    parser.add_argument('--repository', default='timrosenberg/SaxRep')
     parser.add_argument('--bootstrap', type=Path)
     parser.add_argument('--output', type=Path)
     parser.add_argument('--baseline-only', action='store_true')

@@ -95,7 +95,7 @@ jobs:
           python scripts/run_validation.py --source . --baseline "$RUNNER_TEMP/baseline" \
             --output "$RUNNER_TEMP/site" --base-url "${BASE_URL%/}/" --revision "$REVISION" \
             --allow-contract-changes \
-            --live-addresses "https://timrosenberg.github.io/SaxoBrain/addresses.txt"
+            --live-addresses "https://saxrep.com/addresses.txt"
 
       - name: Save the preview and smoke-check artifact
         uses: actions/upload-artifact@v4

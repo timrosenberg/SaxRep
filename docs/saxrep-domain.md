@@ -1,6 +1,6 @@
 # Connect SaxRep to saxrep.com
 
-SaxRep uses the existing Hugo site and GitHub Pages deployment. The configured canonical URL is `https://saxrep.com/`. The repository remains `timrosenberg/SaxoBrain`, and the everyday Obsidian vault stays at `/Users/trosenberg/Documents/GitHub/SaxoBrain`.
+SaxRep uses the existing Hugo site and GitHub Pages deployment. The configured canonical URL is `https://saxrep.com/`. The repository is `timrosenberg/SaxRep`. It was renamed from `timrosenberg/SaxoBrain`, and nothing in the project depends on GitHub's redirects from the old name. The everyday Obsidian vault stays at `/Users/trosenberg/Documents/GitHub/SaxoBrain`.
 
 ## Current state
 
@@ -14,15 +14,15 @@ Checked on November 12, 2026, after Tim reported that Claude completed the domai
 - The live HTML still references `/SaxoBrain/css/site.css`, while the stylesheet is served at `/css/site.css`. A new-domain rebuild is needed to restore styling and the matching script paths.
 - The older source configuration used `saxobrain.timothyrosenberg.com`. The Pages API does not report that hostname as its custom domain. Its historical use by visitors is unknown.
 
-The Pages, DNS, and HTTPS setup is verified. A successful publish using the new domain remains outstanding. Source review and publication are tracked in [issue #6](https://github.com/timrosenberg/SaxoBrain/issues/6).
+The Pages, DNS, and HTTPS setup is verified. A successful publish using the new domain remains outstanding. Source review and publication are tracked in [issue #6](https://github.com/timrosenberg/SaxRep/issues/6).
 
 ## Review and publish the rebrand
 
-Review the change linked to [issue #6](https://github.com/timrosenberg/SaxoBrain/issues/6). Follow the structural review and merge process in [Publishing SaxRep](publishing.md). The agent needs Tim's explicit authorization before committing, pushing, merging, or publishing.
+Review the change linked to [issue #6](https://github.com/timrosenberg/SaxRep/issues/6). Follow the structural review and merge process in [Publishing SaxRep](publishing.md). The agent needs Tim's explicit authorization before committing, pushing, merging, or publishing.
 
 The workflow intentionally builds with the base URL returned by GitHub Pages. The source `baseURL` change is already included in this rebrand. It keeps local builds consistent with the HTTPS domain. It does not control the URL override used by the publishing workflow.
 
-The workflow reads the live address manifest at `https://timrosenberg.github.io/SaxoBrain/addresses.txt`. That URL redirects to the custom domain. The address guard uses the original URL's `/SaxoBrain` prefix to compare the old artifact's paths with new root paths. Reading the old artifact only through the new domain caused PR #7's first check to report every prefixed path as lost. The trusted source baseline remains required, and genuine missing or duplicate paths still stop publication.
+The workflow reads the live address manifest at `https://saxrep.com/addresses.txt`. The live site serves root paths, so no hosting prefix is involved. During the domain move, the workflow read the manifest through the old GitHub Pages URL so the address guard could strip its `/SaxoBrain` prefix. That URL depended on the repository name, so it was retired before the rename. The trusted source baseline remains required, and genuine missing or duplicate paths still stop publication.
 
 Keep the existing workflow concurrency group through the migration. This keeps deployment serialization consistent with already-running releases.
 
@@ -30,7 +30,7 @@ Keep the existing workflow concurrency group through the migration. This keeps d
 
 The Pages custom domain, DNS records, and HTTPS settings below are already verified. Keep these steps as the setup reference. Continue with release verification instead of repeating the completed settings changes.
 
-1. Open the repository's [Pages settings](https://github.com/timrosenberg/SaxoBrain/settings/pages). Set the custom domain to `saxrep.com` and save it before changing DNS.
+1. Open the repository's [Pages settings](https://github.com/timrosenberg/SaxRep/settings/pages). Set the custom domain to `saxrep.com` and save it before changing DNS.
 2. At the DNS provider, replace the root parking records with the following records. Remove a conflicting parking or forwarding record only as part of the approved domain cutover. Preserve unrelated mail, verification, and other service records.
 
    | Type | Host | Value |
@@ -54,7 +54,7 @@ These records and setup steps follow GitHub's [custom-domain documentation](http
 Read back the Pages settings and check DNS:
 
 ```sh
-gh api repos/timrosenberg/SaxoBrain/pages --jq '{html_url,cname,https_enforced,build_type}'
+gh api repos/timrosenberg/SaxRep/pages --jq '{html_url,cname,https_enforced,build_type}'
 dig +short saxrep.com A
 dig +short www.saxrep.com CNAME
 ```
